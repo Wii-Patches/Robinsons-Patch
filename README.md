@@ -77,3 +77,12 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md) for how it works.
 ## Credits
 
 Patches by quatric.
+
+Copyright (c) 2026 quatric
+
+
+---
+
+## Contact
+
+- Discord: https://discord.gg/GDsUqK498S
