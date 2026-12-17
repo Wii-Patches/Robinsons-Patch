@@ -12,10 +12,11 @@ above).  The first 0x20 bytes are skipped: the word at 0x80001800 is overwritten
 by the OS early on.  The routines hold no variables of their own; their state
 is in zeroed padding of the game's init section (STATE in src/gen_pad.py).
 """
+
 CAVE_BASE = 0x80001820
 CAVE_LIMIT = 0x80003000
 
-PAD_BASE = 0x80001820         # controller hook trampolines
+PAD_BASE = 0x80001820  # controller hook trampolines
 PAD_END = 0x80003000
 
-WINDOWS = {'pad': (PAD_BASE, PAD_END)}
+WINDOWS = {"pad": (PAD_BASE, PAD_END)}
