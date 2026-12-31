@@ -78,7 +78,7 @@ See [docs/TECHNICAL.md](docs/TECHNICAL.md) for how it works.
 
 Patches by quatric.
 
-Copyright (c) 2026 quatric
+Copyright (c) 2026-2027 quatric
 
 
 ---
